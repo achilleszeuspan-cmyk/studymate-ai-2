@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080f20">
+  <meta name="description" content="Your Personal AI Study Companion">
+  <title>StudyMate AI 2.0</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand">
+        <div class="logo">S</div>
+        <div>
+          <h1>StudyMate <span>AI</span></h1>
+          <p>YOUR PERSONAL STUDY COMPANION</p>
+        </div>
+      </div>
+      <button class="profile-btn" aria-label="Profile">👤</button>
+    </header>
+
+    <main>
+      <section class="welcome">
+        <p class="eyebrow">WELCOME TO YOUR STUDY SPACE</p>
+        <h2>Learn smarter.<br><span>Achieve more.</span></h2>
+        <p>Your learning journey starts here.</p>
+      </section>
+
+      <section class="stats">
+        <article class="stat-card">
+          <span>📚</span>
+          <h3 id="notesCount">0</h3>
+          <p>My Notes</p>
+        </article>
+        <article class="stat-card">
+          <span>✅</span>
+          <h3 id="tasksCount">0</h3>
+          <p>Study Tasks</p>
+        </article>
+        <article class="stat-card">
+          <span>🎯</span>
+          <h3 id="quizCount">0</h3>
+          <p>Quizzes</p>
+        </article>
+      </section>
+
+      <section class="section">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">YOUR LEARNING TOOLS</p>
+            <h2>Study Dashboard</h2>
+          </div>
+        </div>
+
+        <div class="tools-grid">
+          <button class="tool-card" data-page="tutor">
+            <span>🤖</span><strong>AI Tutor</strong>
+            <small>Learn with AI</small>
+          </button>
+          <button class="tool-card" data-page="notes">
+            <span>📝</span><strong>Smart Notes</strong>
+            <small>Save your notes</small>
+          </button>
+          <button class="tool-card" data-page="quiz">
+            <span>🧠</span><strong>Quiz Lab</strong>
+            <small>Test your knowledge</small>
+          </button>
+          <button class="tool-card" data-page="planner">
+            <span>📅</span><strong>Study Planner</strong>
+            <small>Organise your day</small>
+          </button>
+          <button class="tool-card" data-page="progress">
+            <span>📊</span><strong>My Progress</strong>
+            <small>Track your learning</small>
+          </button>
+          <button class="tool-card" data-page="library">
+            <span>📚</span><strong>Subject Library</strong>
+            <small>Explore subjects</small>
+          </button>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">KEEP MOVING FORWARD</p>
+            <h2>Quick Study Goal</h2>
+          </div>
+        </div>
+        <div class="goal-card">
+          <h3>Make today productive ✨</h3>
+          <p>Small steps every day lead to big achievements.</p>
+          <button id="startBtn" class="primary-btn">Start Studying →</button>
+        </div>
+      </section>
+    </main>
+
+    <nav class="bottom-nav">
+      <button class="active" data-page="home">⌂<small>Home</small></button>
+      <button data-page="tutor">✧<small>AI Tutor</small></button>
+      <button data-page="notes">▤<small>Notes</small></button>
+      <button data-page="planner">▦<small>Planner</small></button>
+      <button data-page="progress">◫<small>Progress</small></button>
+    </nav>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
